@@ -14,8 +14,7 @@ A comprehensive, cross-platform mobile application developed to streamline veter
 * **Frontend:** Flutter, Dart
 * **Backend:** Supabase (PostgreSQL, Authentication, Storage)
 
-## 📸 Screenshots
-*(Buraya daha sonra uygulamanın 2-3 adet ekran görüntüsünü ekleyebilirsin)*
+
 
 ## ⚙️ How to Run
 
