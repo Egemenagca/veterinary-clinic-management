@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "310683689176",
+    "project_id": "vettapp-f33ce",
+    "storage_bucket": "vettapp-f33ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:310683689176:android:886301e4683e791817f7ad",
+        "android_client_info": {
+          "package_name": "com.example.vet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSQFThyrrLTjOl1ffymuDbuNR7g02i3nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
